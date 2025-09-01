@@ -1,0 +1,26 @@
+# Model checkpoints and data
+checkpoints/
+data/
+*.pt
+*.pth
+*.pkl
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
